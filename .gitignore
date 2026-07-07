@@ -1,0 +1,26 @@
+# Hardhat files
+artifacts/
+cache/
+typechain/
+typechain-types/
+coverage/
+coverage.json
+
+# Environment variables
+.env
+
+# Dependency directory
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+.agents/
+.gemini/
+
+# Logs
+*.log
